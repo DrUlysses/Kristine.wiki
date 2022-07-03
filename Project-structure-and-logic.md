@@ -18,3 +18,13 @@ User becomes a JSON form with one of the several lists:
 User sends a playlist to the server
 ### "/song" GET:
 Returns a song as file ("current", "next" and "previous" are parameters)
+# Sockets
+### "/status", "get_status":
+Returns next data:
+'status', 'current_time', 'remaining_time'
+### "/status", "check_music_folder":
+Server rechecks the music folder to find new songs.
+### "/status", "play_pause":
+Play/pause switch.
+### "/status", "play_next" / "play_previous":
+Play next/previous song
