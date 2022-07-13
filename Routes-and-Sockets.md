@@ -1,3 +1,4 @@
+# Routes
 ### "/" GET: 
 Main Player page. Shows a list of the tracks in library (w/ tabs "Songs", "Artists").
 There is a floating Player as well - it shows a standard Layout (Album cover, song timeline, back-play/pause-forward and repeat buttons)
